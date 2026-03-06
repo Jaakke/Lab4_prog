@@ -1,0 +1,34 @@
+{
+  "commands": [
+    {
+      "name": "observe",
+      "description": "Наблюдать за экранами",
+      "action": "observe"
+    },
+    {
+      "name": "collapse",
+      "description": "Происходит обвал",
+      "action": "FallAction"
+    },
+    {
+      "name": "run",
+      "description": "Караулькин выбегает",
+      "action": "RunAction"
+    },
+    {
+      "name": "call",
+      "description": "Созвать прохожих",
+      "action": "CallPasserbyAction"
+    },
+    {
+      "name": "search",
+      "description": "Поиск обломков",
+      "action": "SearchDebrisAction"
+    },
+    {
+      "name": "exit",
+      "description": "Завершить сценарий",
+      "action": "FinishAction"
+    }
+  ]
+}
